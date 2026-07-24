@@ -1,0 +1,20 @@
+{
+  "name": "ppt-style-pilot-marketplace",
+  "interface": {
+    "displayName": "PPT Style Pilot"
+  },
+  "plugins": [
+    {
+      "name": "ppt-style-pilot",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ppt-style-pilot"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "1.0",
+  "defaultRatio": {
+    "primary": 0.75,
+    "secondary": 0.25
+  },
+  "formalRatio": {
+    "primary": 0.82,
+    "secondary": 0.18
+  },
+  "recommendedPairs": [
+    {"primary": "apple-keynote", "secondary": "swiss-style", "strength": 5, "function": "Add disciplined information hierarchy."},
+    {"primary": "apple-keynote", "secondary": "futuristic-technology", "strength": 4, "function": "Add credible future-product atmosphere."},
+    {"primary": "apple-keynote", "secondary": "liquid-glass", "strength": 3, "function": "Add restrained digital material depth."},
+    {"primary": "swiss-style", "secondary": "data-storytelling", "strength": 5, "function": "Add analytical charts and evidence structure."},
+    {"primary": "swiss-style", "secondary": "futuristic-technology", "strength": 3, "function": "Add selective innovation cues."},
+    {"primary": "swiss-style", "secondary": "architecture-portfolio", "strength": 4, "function": "Add spatial and technical portfolio frames."},
+    {"primary": "editorial-magazine", "secondary": "scandinavian-nordic", "strength": 5, "function": "Add warmth and natural product context."},
+    {"primary": "editorial-magazine", "secondary": "japandi", "strength": 5, "function": "Add quiet materiality and Eastern restraint."},
+    {"primary": "editorial-magazine", "secondary": "luxury-fashion", "strength": 4, "function": "Add campaign-level visual drama."},
+    {"primary": "luxury-fashion", "secondary": "editorial-magazine", "strength": 5, "function": "Add readable narrative and captions."},
+    {"primary": "luxury-fashion", "secondary": "swiss-style", "strength": 3, "function": "Add disciplined commercial information."},
+    {"primary": "bauhaus", "secondary": "architecture-portfolio", "strength": 4, "function": "Add spatial evidence and technical order."},
+    {"primary": "bauhaus", "secondary": "swiss-style", "strength": 4, "function": "Keep expressive geometry structured."},
+    {"primary": "scandinavian-nordic", "secondary": "editorial-magazine", "strength": 5, "function": "Add brand storytelling and page rhythm."},
+    {"primary": "scandinavian-nordic", "secondary": "japandi", "strength": 5, "function": "Add quiet material and ritual cues."},
+    {"primary": "japandi", "secondary": "editorial-magazine", "strength": 4, "function": "Add richer narrative sequencing."},
+    {"primary": "japandi", "secondary": "scandinavian-nordic", "strength": 5, "function": "Add functional warmth and accessibility."},
+    {"primary": "cinematic-storytelling", "secondary": "luxury-fashion", "strength": 4, "function": "Add campaign polish and typographic restraint."},
+    {"primary": "cinematic-storytelling", "secondary": "futuristic-technology", "strength": 4, "function": "Add credible science-fiction or technology context."},
+    {"primary": "futuristic-technology", "secondary": "swiss-style", "strength": 5, "function": "Improve clarity and trust."},
+    {"primary": "futuristic-technology", "secondary": "data-storytelling", "strength": 5, "function": "Add accurate data communication."},
+    {"primary": "futuristic-technology", "secondary": "liquid-glass", "strength": 4, "function": "Add limited digital material depth."},
+    {"primary": "data-storytelling", "secondary": "swiss-style", "strength": 5, "function": "Add refined grid and typographic hierarchy."},
+    {"primary": "data-storytelling", "secondary": "apple-keynote", "strength": 3, "function": "Create stage-ready summary moments."},
+    {"primary": "neo-brutalism", "secondary": "swiss-style", "strength": 4, "function": "Keep experimental typography readable."},
+    {"primary": "neo-brutalism", "secondary": "bauhaus", "strength": 3, "function": "Add functional geometric logic."},
+    {"primary": "liquid-glass", "secondary": "apple-keynote", "strength": 4, "function": "Keep product storytelling minimal."},
+    {"primary": "liquid-glass", "secondary": "futuristic-technology", "strength": 5, "function": "Add spatial technology context."},
+    {"primary": "memphis", "secondary": "bauhaus", "strength": 3, "function": "Impose clearer geometric structure."},
+    {"primary": "memphis", "secondary": "swiss-style", "strength": 2, "function": "Improve hierarchy without removing playfulness."},
+    {"primary": "architecture-portfolio", "secondary": "swiss-style", "strength": 5, "function": "Add rigorous grid and labels."},
+    {"primary": "architecture-portfolio", "secondary": "editorial-magazine", "strength": 4, "function": "Add project narrative and photography rhythm."}
+  ],
+  "blockedPairs": [
+    ["luxury-fashion", "memphis"],
+    ["luxury-fashion", "neo-brutalism"],
+    ["japandi", "memphis"],
+    ["scandinavian-nordic", "futuristic-technology"],
+    ["data-storytelling", "memphis"],
+    ["data-storytelling", "neo-brutalism"],
+    ["architecture-portfolio", "liquid-glass"],
+    ["apple-keynote", "memphis"]
+  ]
+}

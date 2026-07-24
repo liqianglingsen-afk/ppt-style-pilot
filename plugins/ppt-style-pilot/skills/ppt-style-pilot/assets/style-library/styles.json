@@ -1,0 +1,300 @@
+{
+  "schemaVersion": "1.0",
+  "scale": {
+    "minimum": 1,
+    "maximum": 10
+  },
+  "dimensions": [
+    "clarity",
+    "trust",
+    "emotion",
+    "premium",
+    "innovation",
+    "warmth",
+    "density",
+    "data",
+    "photography",
+    "stage",
+    "reading",
+    "experimentation"
+  ],
+  "styles": [
+    {
+      "id": "apple-keynote",
+      "nameZh": "Apple Keynote 极简发布会风",
+      "nameEn": "Apple Keynote",
+      "summary": "以大留白、单页单观点和产品主视觉构建舞台传播力。",
+      "bestFor": ["产品发布", "科技品牌", "新品介绍", "高端商业活动"],
+      "avoidFor": ["高密度研究报告", "大量表格", "需要独立阅读的长文档"],
+      "scores": {"clarity": 9, "trust": 8, "emotion": 7, "premium": 9, "innovation": 9, "warmth": 4, "density": 3, "data": 5, "photography": 8, "stage": 10, "reading": 4, "experimentation": 5},
+      "palette": {"backgrounds": ["#000000", "#F5F5F7"], "text": ["#FFFFFF", "#1D1D1F"], "accents": ["#0071E3"], "rule": "Use monochrome fields and one restrained product accent."},
+      "typography": {"display": ["SF Pro Display", "Helvetica Neue", "Arial"], "body": ["SF Pro Text", "Helvetica Neue", "Arial"], "rule": "Use very large short headlines and minimal supporting copy."},
+      "layout": {"grid": "Centered or asymmetric stage composition with generous safe areas.", "density": "low", "composition": "One hero object or statement per slide."},
+      "imagery": {"rule": "Use precise product photography, controlled lighting, and clean negative space.", "dependence": "high"},
+      "charts": {"rule": "Show one conclusion or metric at a time; remove nonessential axes and legends.", "density": "low"},
+      "pageTypes": ["minimal-cover", "single-proposition", "hero-product", "single-metric", "feature-reveal"],
+      "forbidden": ["small multi-card dashboards", "long paragraphs", "multiple competing hero images", "decorative gradients without product logic"],
+      "caseLinks": [
+        {"label": "Apple Events", "url": "https://www.apple.com/apple-events/"},
+        {"label": "Apple YouTube live events", "url": "https://www.youtube.com/@Apple/streams"}
+      ]
+    },
+    {
+      "id": "swiss-style",
+      "nameZh": "瑞士国际主义风格",
+      "nameEn": "Swiss Style",
+      "summary": "以严格网格、无衬线字体和客观层级建立理性、专业的视觉秩序。",
+      "bestFor": ["品牌战略", "企业介绍", "投资路演", "咨询方案", "研究报告"],
+      "avoidFor": ["强情绪消费传播", "儿童主题", "需要华丽装饰的活动"],
+      "scores": {"clarity": 10, "trust": 9, "emotion": 4, "premium": 8, "innovation": 6, "warmth": 3, "density": 8, "data": 8, "photography": 6, "stage": 7, "reading": 9, "experimentation": 4},
+      "palette": {"backgrounds": ["#F4F3EF", "#FFFFFF"], "text": ["#111111", "#333333"], "accents": ["#E53935"], "rule": "Use black, white, gray, and one functional saturated accent."},
+      "typography": {"display": ["Helvetica Neue", "Arial", "Inter"], "body": ["Helvetica Neue", "Arial", "Inter"], "rule": "Use left alignment, strong scale contrast, and consistent baselines."},
+      "layout": {"grid": "Strict modular grid with asymmetric placement and visible alignment logic.", "density": "medium-high", "composition": "Let hierarchy and spacing carry the design."},
+      "imagery": {"rule": "Use objective photography or tightly cropped images aligned to the grid.", "dependence": "medium"},
+      "charts": {"rule": "Use direct labels, thin rules, restrained color, and conclusion-led annotations.", "density": "medium-high"},
+      "pageTypes": ["grid-cover", "section-index", "argument-evidence", "modular-comparison", "annotated-chart"],
+      "forbidden": ["centered decorative copy", "soft random shadows", "multiple accent colors", "unstructured collage"],
+      "caseLinks": [
+        {"label": "Swiss Style design presentation", "url": "https://www.behance.net/gallery/18743755/Swiss-Style-A-Design-Presentation"},
+        {"label": "Swiss Style PowerPoint template", "url": "https://www.behance.net/gallery/1362567/Swiss-Style-PowerPoint-Template"}
+      ]
+    },
+    {
+      "id": "editorial-magazine",
+      "nameZh": "高端杂志编辑风",
+      "nameEn": "Editorial Magazine",
+      "summary": "以摄影、跨页节奏和衬线与无衬线组合塑造品牌文化与生活方式感。",
+      "bestFor": ["品牌手册", "美妆", "食品与咖啡", "空间", "生活方式项目"],
+      "avoidFor": ["极高密度数据汇报", "纯技术架构说明", "缺乏优质图片的内容"],
+      "scores": {"clarity": 7, "trust": 7, "emotion": 9, "premium": 9, "innovation": 6, "warmth": 8, "density": 6, "data": 4, "photography": 10, "stage": 7, "reading": 8, "experimentation": 6},
+      "palette": {"backgrounds": ["#F2EEE7", "#FFFFFF", "#171717"], "text": ["#171717", "#F7F4EF"], "accents": ["#9A6B4F"], "rule": "Favor warm neutrals, ink black, and one material-inspired accent."},
+      "typography": {"display": ["Source Serif 4", "Bodoni 72", "Georgia"], "body": ["Inter", "Helvetica Neue", "Arial"], "rule": "Pair expressive serif display type with quiet sans-serif body copy."},
+      "layout": {"grid": "Editorial columns with controlled irregular whitespace and caption systems.", "density": "medium", "composition": "Alternate image-led spreads with typographic pauses."},
+      "imagery": {"rule": "Use art-directed photography, strong crops, natural texture, and meaningful captions.", "dependence": "very-high"},
+      "charts": {"rule": "Keep charts minimal and editorial; prefer annotated facts, timelines, and small multiples.", "density": "low-medium"},
+      "pageTypes": ["editorial-cover", "photo-text-spread", "manifesto", "product-story", "quote-caption", "lookbook-grid"],
+      "forbidden": ["generic stock-photo grids", "bright corporate gradients", "dashboard cards", "unrelated decorative icons"],
+      "caseLinks": [
+        {"label": "Skincare editorial pitch deck", "url": "https://www.behance.net/gallery/210969321/Pitch-Deck-Presentation-Design-for-Skincare"},
+        {"label": "ALIBERRA editorial presentation", "url": "https://www.behance.net/gallery/240434359/ALIBERRA-Editorial-Presentation"}
+      ]
+    },
+    {
+      "id": "luxury-fashion",
+      "nameZh": "奢侈品时尚风",
+      "nameEn": "Luxury Fashion",
+      "summary": "用极少文字、强摄影裁切和高度克制的排版制造气场与品牌距离感。",
+      "bestFor": ["奢侈品", "珠宝", "时尚", "高端美妆", "艺术品"],
+      "avoidFor": ["大众信息服务", "密集数据", "需要详细解释的培训材料"],
+      "scores": {"clarity": 6, "trust": 7, "emotion": 9, "premium": 10, "innovation": 6, "warmth": 4, "density": 2, "data": 2, "photography": 10, "stage": 8, "reading": 4, "experimentation": 6},
+      "palette": {"backgrounds": ["#050505", "#F7F5F1"], "text": ["#F7F5F1", "#111111"], "accents": ["#B89A67"], "rule": "Use black, off-white, and a rare metallic or skin-tone accent."},
+      "typography": {"display": ["Bodoni 72", "Didot", "Cormorant Garamond"], "body": ["Helvetica Neue", "Inter", "Arial"], "rule": "Use oversized refined serif type with very sparse sans-serif metadata."},
+      "layout": {"grid": "Large image fields, deliberate cropping, and extreme whitespace.", "density": "very-low", "composition": "Create tension through scale, absence, and asymmetry."},
+      "imagery": {"rule": "Require campaign-grade photography with controlled art direction and tonal consistency.", "dependence": "very-high"},
+      "charts": {"rule": "Avoid conventional charts; use one elegant statistic or a minimal comparison.", "density": "very-low"},
+      "pageTypes": ["campaign-cover", "full-bleed-image", "oversized-wordmark", "collection-sequence", "single-statistic"],
+      "forbidden": ["busy infographics", "rounded cards", "cheerful icon sets", "multiple accent colors", "long explanatory copy"],
+      "caseLinks": [
+        {"label": "Vogue fashion brand pitch deck", "url": "https://www.behance.net/gallery/216317329/Vogue-Fashion-Brand-Pitch-Deck"},
+        {"label": "COSY SUNDAY", "url": "https://www.behance.net/gallery/221642015/COSY-SUNDAY"}
+      ]
+    },
+    {
+      "id": "bauhaus",
+      "nameZh": "包豪斯现代主义风",
+      "nameEn": "Bauhaus",
+      "summary": "以原色、几何、粗线和功能主义排版形成高辨识度的艺术现代主义。",
+      "bestFor": ["艺术活动", "设计教育", "高校项目", "展览", "文创"],
+      "avoidFor": ["保守金融汇报", "医疗合规材料", "需要低调奢华的品牌"],
+      "scores": {"clarity": 7, "trust": 6, "emotion": 8, "premium": 5, "innovation": 8, "warmth": 5, "density": 6, "data": 5, "photography": 4, "stage": 8, "reading": 6, "experimentation": 8},
+      "palette": {"backgrounds": ["#F2EBDD", "#111111"], "text": ["#111111", "#F2EBDD"], "accents": ["#D62828", "#F2C230", "#1D4E89"], "rule": "Use red, yellow, and blue as structured functional accents, not confetti."},
+      "typography": {"display": ["Futura", "Avenir Next", "Montserrat"], "body": ["Inter", "Arial", "Helvetica Neue"], "rule": "Let type participate in geometric composition."},
+      "layout": {"grid": "Functional asymmetric geometry with circles, bars, and clear directional movement.", "density": "medium", "composition": "Balance one dominant geometric gesture with disciplined text."},
+      "imagery": {"rule": "Use architecture, workshop, artifact, or poster imagery with graphic crops.", "dependence": "low-medium"},
+      "charts": {"rule": "Use primary colors only to encode categories and preserve strong geometric simplicity.", "density": "medium"},
+      "pageTypes": ["geometric-cover", "manifesto", "timeline", "workshop-grid", "poster-section"],
+      "forbidden": ["random playful shapes", "pastel gradients", "soft glass cards", "ornamental serif body copy"],
+      "caseLinks": [
+        {"label": "Presentation on Bauhaus school", "url": "https://www.behance.net/gallery/162082223/Presentation-on-Bauhaus-school-prezentacija-bauhaus"},
+        {"label": "Bauhaus presentation design", "url": "https://www.behance.net/gallery/176360055/Presentation-design-Bauhaus"}
+      ]
+    },
+    {
+      "id": "scandinavian-nordic",
+      "nameZh": "北欧极简风",
+      "nameEn": "Scandinavian Nordic",
+      "summary": "通过暖白、自然光、柔和排版和功能主义建立舒适、可信、长期主义的品牌感。",
+      "bestFor": ["家居", "咖啡器具", "食品", "可持续品牌", "生活方式"],
+      "avoidFor": ["强烈舞台发布", "赛博科技", "高压销售型路演"],
+      "scores": {"clarity": 8, "trust": 8, "emotion": 7, "premium": 7, "innovation": 5, "warmth": 10, "density": 5, "data": 4, "photography": 9, "stage": 5, "reading": 8, "experimentation": 3},
+      "palette": {"backgrounds": ["#F4F0E8", "#FFFFFF"], "text": ["#2B2B28", "#555650"], "accents": ["#72806A", "#C7A47A"], "rule": "Use warm white, light wood, gray-green, and low-saturation natural accents."},
+      "typography": {"display": ["Avenir Next", "Inter", "Helvetica Neue"], "body": ["Inter", "Avenir Next", "Arial"], "rule": "Use calm sans-serif hierarchy with comfortable line spacing."},
+      "layout": {"grid": "Simple functional grid with generous but lived-in whitespace.", "density": "low-medium", "composition": "Pair natural imagery with quiet explanatory text."},
+      "imagery": {"rule": "Use natural light, tactile materials, real environments, and subdued color grading.", "dependence": "high"},
+      "charts": {"rule": "Use muted colors, rounded line joins only when appropriate, and clear direct labels.", "density": "low"},
+      "pageTypes": ["warm-cover", "material-story", "product-in-use", "sustainability-fact", "quiet-comparison"],
+      "forbidden": ["neon colors", "hard sci-fi effects", "aggressive diagonal layouts", "crowded dashboards"],
+      "caseLinks": [
+        {"label": "Olyve presentation", "url": "https://www.behance.net/gallery/85244479/Olyve-Presentation"},
+        {"label": "Brandstädler company presentation", "url": "https://www.behance.net/gallery/186207593/Company-presentation-Partnership-offer-Brandstaedler"}
+      ]
+    },
+    {
+      "id": "japandi",
+      "nameZh": "日式与北欧融合风",
+      "nameEn": "Japandi",
+      "summary": "把日式留白、侘寂材质和北欧功能主义结合为安静、国际化的东方气质。",
+      "bestFor": ["茶与咖啡", "香氛", "家居", "空间设计", "疗愈品牌"],
+      "avoidFor": ["数据密集汇报", "激进科技发布", "高能量青年活动"],
+      "scores": {"clarity": 7, "trust": 7, "emotion": 8, "premium": 8, "innovation": 5, "warmth": 9, "density": 3, "data": 3, "photography": 9, "stage": 5, "reading": 7, "experimentation": 4},
+      "palette": {"backgrounds": ["#EEE9DF", "#F8F6F1"], "text": ["#292722", "#5B564D"], "accents": ["#8B7964", "#6D7667"], "rule": "Use clay, linen, wood, stone, and moss tones at low saturation."},
+      "typography": {"display": ["Source Han Serif SC", "Noto Serif CJK SC", "Source Serif 4"], "body": ["Source Han Sans SC", "Noto Sans CJK SC", "Inter"], "rule": "Use restrained type with delicate hierarchy and deliberate empty space."},
+      "layout": {"grid": "Quiet asymmetry, low density, and careful material or object placement.", "density": "low", "composition": "Let texture and silence create emphasis."},
+      "imagery": {"rule": "Use natural materials, soft directional light, imperfect surfaces, and still-life restraint.", "dependence": "high"},
+      "charts": {"rule": "Use only essential charts with earth-tone accents and fine rules.", "density": "very-low"},
+      "pageTypes": ["quiet-cover", "material-still-life", "ritual-sequence", "spatial-pause", "brand-philosophy"],
+      "forbidden": ["bright primaries", "heavy drop shadows", "dense iconography", "busy geometric patterns"],
+      "caseLinks": [
+        {"label": "Okmodo Japandi presentation", "url": "https://www.behance.net/gallery/248658709/Okmodo-Interior-Design-Presentation-Template"},
+        {"label": "Gishiki Matcha identity", "url": "https://www.behance.net/gallery/232319829/Gishiki-Matcha-Brand-Identity-Packaging-design"}
+      ]
+    },
+    {
+      "id": "cinematic-storytelling",
+      "nameZh": "电影叙事风",
+      "nameEn": "Cinematic Storytelling",
+      "summary": "通过宽银幕构图、情绪光影和章节节奏把演示组织成悬念与转折。",
+      "bestFor": ["品牌故事", "影视项目", "广告方案", "活动提案", "概念发布"],
+      "avoidFor": ["需要快速查阅的报告", "大量表格", "严格合规说明"],
+      "scores": {"clarity": 6, "trust": 6, "emotion": 10, "premium": 8, "innovation": 8, "warmth": 5, "density": 3, "data": 3, "photography": 10, "stage": 10, "reading": 3, "experimentation": 8},
+      "palette": {"backgrounds": ["#080A0D", "#15171B"], "text": ["#F4F1EA", "#B6B2AA"], "accents": ["#C9232A"], "rule": "Use deep cinematic blacks, controlled highlights, and one narrative accent."},
+      "typography": {"display": ["Helvetica Neue", "DIN Condensed", "Inter"], "body": ["Inter", "Helvetica Neue", "Arial"], "rule": "Use title-card scale and subtitle-like supporting text."},
+      "layout": {"grid": "Widescreen frames with cinematic negative space and chapter transitions.", "density": "low", "composition": "Sequence suspense, conflict, discovery, turn, and resolution."},
+      "imagery": {"rule": "Use filmic stills, directional light, environmental context, and consistent color grading.", "dependence": "very-high"},
+      "charts": {"rule": "Transform only essential data into dramatic single-metric or annotated evidence frames.", "density": "very-low"},
+      "pageTypes": ["cold-open", "chapter-card", "full-bleed-still", "conflict-reveal", "resolution", "closing-frame"],
+      "forbidden": ["generic dark templates", "dense bullet lists", "inconsistent image grading", "bright dashboard widgets"],
+      "caseLinks": [
+        {"label": "Pitch deck for Netflix", "url": "https://www.behance.net/gallery/92316247/Pitch-Deck-for-Netflix"},
+        {"label": "Heart Metrics pitch deck", "url": "https://www.behance.net/gallery/184885711/Heart-Metrics-Solutions-Pitch-Deck-Presentation"}
+      ]
+    },
+    {
+      "id": "futuristic-technology",
+      "nameZh": "未来科技风",
+      "nameEn": "Futuristic Technology",
+      "summary": "使用深色空间、抽象三维、真实技术界面和克制光效表现未来产品。",
+      "bestFor": ["AI", "硬件", "SaaS", "医疗科技", "金融科技"],
+      "avoidFor": ["传统政府汇报", "自然生活方式品牌", "缺乏技术内容的项目"],
+      "scores": {"clarity": 7, "trust": 6, "emotion": 7, "premium": 7, "innovation": 10, "warmth": 2, "density": 6, "data": 8, "photography": 5, "stage": 9, "reading": 6, "experimentation": 8},
+      "palette": {"backgrounds": ["#060812", "#0D1324"], "text": ["#F1F5FF", "#A7B1CA"], "accents": ["#5B7CFF", "#22D3C5"], "rule": "Use one cool gradient family with true dark-space hierarchy."},
+      "typography": {"display": ["Space Grotesk", "Inter", "Avenir Next"], "body": ["Inter", "Arial", "Helvetica Neue"], "rule": "Use geometric sans-serif type and precise technical labels."},
+      "layout": {"grid": "Technical grid with depth layers, but preserve clear reading order.", "density": "medium", "composition": "Use one spatial visual system rather than unrelated glowing cards."},
+      "imagery": {"rule": "Use authentic hardware, abstract 3D systems, scientific imagery, or credible product UI.", "dependence": "medium"},
+      "charts": {"rule": "Use luminous accents only for encoded focus; retain real axes, units, and annotations.", "density": "medium-high"},
+      "pageTypes": ["dark-tech-cover", "system-map", "product-interface", "data-signal", "future-roadmap"],
+      "forbidden": ["random blue-purple glow", "fake code", "decorative data", "excessive glass panels", "unreadable low contrast"],
+      "caseLinks": [
+        {"label": "Open Web business presentation", "url": "https://www.behance.net/gallery/224757449/Open-Web-Business-Presentation-Design"},
+        {"label": "Horizon Technology and AI", "url": "https://www.behance.net/gallery/205243419/Horizon-Technology-AI-Presentation-Template"}
+      ]
+    },
+    {
+      "id": "data-storytelling",
+      "nameZh": "数据叙事与咨询风",
+      "nameEn": "Data Storytelling",
+      "summary": "以结论式标题、证据图表和功能性色彩把复杂信息转化为行动判断。",
+      "bestFor": ["经营分析", "战略方案", "投资路演", "研究报告", "正式汇报"],
+      "avoidFor": ["纯情绪品牌影片", "时尚 Lookbook", "缺乏有效数据的内容"],
+      "scores": {"clarity": 10, "trust": 10, "emotion": 3, "premium": 7, "innovation": 5, "warmth": 3, "density": 10, "data": 10, "photography": 2, "stage": 6, "reading": 10, "experimentation": 2},
+      "palette": {"backgrounds": ["#FFFFFF", "#F3F5F7"], "text": ["#15202B", "#46515C"], "accents": ["#2463A7", "#D45B45"], "rule": "Assign colors to meaning and use neutral fields for all other content."},
+      "typography": {"display": ["Arial", "Inter", "Helvetica Neue"], "body": ["Arial", "Inter", "Helvetica Neue"], "rule": "Use conclusion-led titles and compact but readable analytical hierarchy."},
+      "layout": {"grid": "Consistent report grid with title, evidence, annotation, and implication zones.", "density": "high", "composition": "Lead with the answer, then show evidence and action."},
+      "imagery": {"rule": "Use diagrams, maps, and selective contextual photography only when evidential.", "dependence": "low"},
+      "charts": {"rule": "Use accurate scales, direct labels, highlighted evidence, source footers, and explicit takeaways.", "density": "high"},
+      "pageTypes": ["executive-summary", "answer-evidence", "annotated-chart", "driver-tree", "scenario-table", "action-roadmap"],
+      "forbidden": ["decorative charts", "unlabelled axes", "rainbow palettes", "insight-free dashboards", "tiny source text"],
+      "caseLinks": [
+        {"label": "McKinsey Technology Trends Outlook", "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-top-trends-in-tech"}
+      ]
+    },
+    {
+      "id": "neo-brutalism",
+      "nameZh": "新粗野主义风",
+      "nameEn": "Neo-Brutalism",
+      "summary": "用巨大字体、硬边框、暴露网格和故意生硬的构图形成青年实验气质。",
+      "bestFor": ["艺术", "潮流", "新媒体", "青年文化", "创意机构"],
+      "avoidFor": ["政府", "医疗", "传统金融", "需要稳健信任的正式场景"],
+      "scores": {"clarity": 6, "trust": 3, "emotion": 8, "premium": 4, "innovation": 9, "warmth": 3, "density": 7, "data": 4, "photography": 6, "stage": 9, "reading": 5, "experimentation": 10},
+      "palette": {"backgrounds": ["#F1F0E8", "#111111"], "text": ["#111111", "#F1F0E8"], "accents": ["#FF4D00", "#B7FF00"], "rule": "Use harsh contrast and one confrontational accent."},
+      "typography": {"display": ["Arial Black", "Helvetica Neue", "Inter"], "body": ["Arial", "Inter", "Helvetica Neue"], "rule": "Use oversized blunt type and visibly mechanical hierarchy."},
+      "layout": {"grid": "Expose the grid, borders, offsets, and deliberate collisions without harming readability.", "density": "medium-high", "composition": "Use raw structure as the visual language."},
+      "imagery": {"rule": "Use flash photography, rough crops, halftone, or documentary texture consistently.", "dependence": "medium"},
+      "charts": {"rule": "Use hard bars, direct labels, and high contrast; never sacrifice accuracy for attitude.", "density": "medium"},
+      "pageTypes": ["brutal-cover", "poster-statement", "exposed-grid", "raw-gallery", "hard-comparison"],
+      "forbidden": ["soft luxury shadows", "pastel wellness imagery", "corporate icon grids", "polished glass effects"],
+      "caseLinks": [
+        {"label": "Research about Brutalism", "url": "https://www.behance.net/gallery/167691527/THE-RESEARCH-ABOUT-BRUTALISM"},
+        {"label": "HAUS Architects identity", "url": "https://www.behance.net/gallery/67339699/HAUS-Architects"}
+      ]
+    },
+    {
+      "id": "liquid-glass",
+      "nameZh": "液态玻璃风",
+      "nameEn": "Liquid Glass",
+      "summary": "用有限的半透明层、柔和高光和空间深度表达数字产品与现代界面感。",
+      "bestFor": ["AI 工具", "SaaS", "应用发布", "数字产品", "科技品牌"],
+      "avoidFor": ["正式政府报告", "纸本文献感内容", "没有数字产品逻辑的项目"],
+      "scores": {"clarity": 6, "trust": 5, "emotion": 7, "premium": 7, "innovation": 9, "warmth": 4, "density": 6, "data": 6, "photography": 4, "stage": 8, "reading": 5, "experimentation": 8},
+      "palette": {"backgrounds": ["#0B1020", "#EAF0FF"], "text": ["#F6F8FF", "#172033"], "accents": ["#7C6CFF", "#4ED7C8"], "rule": "Use one atmospheric gradient and two glass depth levels at most."},
+      "typography": {"display": ["Inter", "SF Pro Display", "Avenir Next"], "body": ["Inter", "SF Pro Text", "Arial"], "rule": "Keep typography simple so material effects do not compete with content."},
+      "layout": {"grid": "Clear base grid with a small number of floating translucent surfaces.", "density": "medium", "composition": "Use depth to explain hierarchy, not to decorate every object."},
+      "imagery": {"rule": "Use abstract light fields, product UI, or 3D forms behind readable glass surfaces.", "dependence": "medium"},
+      "charts": {"rule": "Keep plots opaque enough to read; use glass only for containers or annotations.", "density": "medium"},
+      "pageTypes": ["glass-cover", "product-ui", "floating-feature", "layered-process", "metric-surface"],
+      "forbidden": ["glass on every element", "more than two blur depths", "low-contrast body text", "unrelated gradients", "template-like card walls"],
+      "caseLinks": [
+        {"label": "Liquid Glass animated corporate deck", "url": "https://www.behance.net/gallery/230747485/Liquid-Glass-Animated-Corporate-Presentation-Deck"}
+      ]
+    },
+    {
+      "id": "memphis",
+      "nameZh": "孟菲斯后现代风",
+      "nameEn": "Memphis",
+      "summary": "通过彩色几何、波点和后现代拼贴制造活跃、年轻和反严肃的视觉节奏。",
+      "bestFor": ["年轻消费", "儿童", "创意活动", "校园活动", "娱乐"],
+      "avoidFor": ["严肃路演", "政府", "医疗", "传统金融", "高端奢侈品牌"],
+      "scores": {"clarity": 5, "trust": 3, "emotion": 9, "premium": 3, "innovation": 7, "warmth": 8, "density": 6, "data": 3, "photography": 4, "stage": 8, "reading": 4, "experimentation": 9},
+      "palette": {"backgrounds": ["#FFF6E5", "#222222"], "text": ["#222222", "#FFF6E5"], "accents": ["#FF5B5B", "#FFD447", "#27C5C3", "#7C5CFC"], "rule": "Use a controlled four-color family with large neutral breathing areas."},
+      "typography": {"display": ["Avenir Next Heavy", "Montserrat", "Arial Black"], "body": ["Inter", "Arial", "Helvetica Neue"], "rule": "Use bold friendly display type and simple body copy."},
+      "layout": {"grid": "Playful collage anchored by a hidden alignment system.", "density": "medium", "composition": "Keep one dominant message despite energetic decorative forms."},
+      "imagery": {"rule": "Use cutouts, playful products, illustration, or youthful photography with consistent edges.", "dependence": "low-medium"},
+      "charts": {"rule": "Use simple playful bars or pictograms only for small datasets.", "density": "low"},
+      "pageTypes": ["playful-cover", "sticker-story", "event-agenda", "colorful-gallery", "celebration-close"],
+      "forbidden": ["unlimited random shapes", "tiny decorative text", "serious financial tables", "luxury fashion minimalism"],
+      "caseLinks": [
+        {"label": "Black Monata Memphis presentation", "url": "https://www.behance.net/gallery/135784697/Black-Monata-Memphis-Retro-Presentation-Template"}
+      ]
+    },
+    {
+      "id": "architecture-portfolio",
+      "nameZh": "建筑事务所作品集风",
+      "nameEn": "Architecture Portfolio",
+      "summary": "以模块网格、空间效果图、平面图、材质和尺度注释呈现空间设计证据。",
+      "bestFor": ["建筑", "室内设计", "空间改造", "展陈", "商业地产"],
+      "avoidFor": ["纯软件产品", "情绪消费活动", "没有空间视觉或图纸的内容"],
+      "scores": {"clarity": 8, "trust": 8, "emotion": 6, "premium": 8, "innovation": 6, "warmth": 5, "density": 8, "data": 6, "photography": 9, "stage": 6, "reading": 9, "experimentation": 5},
+      "palette": {"backgrounds": ["#F1F0EC", "#FFFFFF", "#252525"], "text": ["#252525", "#F5F4F0"], "accents": ["#A66A3F"], "rule": "Use model-board neutrals and one material or zoning accent."},
+      "typography": {"display": ["Helvetica Neue", "Avenir Next", "Inter"], "body": ["Inter", "Arial", "Helvetica Neue"], "rule": "Use disciplined technical hierarchy, small metadata, and clear scale labels."},
+      "layout": {"grid": "Modular portfolio grid supporting renders, plans, sections, captions, and material swatches.", "density": "medium-high", "composition": "Balance spatial hero views with technical evidence."},
+      "imagery": {"rule": "Use high-resolution renders, site photography, plans, diagrams, and material details with scale context.", "dependence": "very-high"},
+      "charts": {"rule": "Prefer program diagrams, area schedules, phased timelines, and annotated spatial comparisons.", "density": "medium-high"},
+      "pageTypes": ["portfolio-cover", "site-context", "hero-render", "plan-section", "material-board", "before-after", "program-diagram"],
+      "forbidden": ["generic business icons", "unscaled plans", "unlabelled renders", "random lifestyle photography", "glossy tech cards"],
+      "caseLinks": [
+        {"label": "Architecture Portfolio 2024", "url": "https://www.behance.net/gallery/200231959/Architecture-Portfolio-2024"},
+        {"label": "Egyptian Maritime Museum presentation", "url": "https://www.behance.net/gallery/195240943/EGYPTIAN-MARITIME-MUSEUM-DESIGN-%28GRADUATION-PROJECT%29"}
+      ]
+    }
+  ]
+}

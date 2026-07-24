@@ -1,0 +1,40 @@
+{
+  "name": "ppt-style-pilot",
+  "version": "0.1.0",
+  "description": "Match presentation content to a high-quality visual style and orchestrate research, asset sourcing, Presentations authoring, and QA.",
+  "author": {
+    "name": "Leo",
+    "url": "https://github.com/liqianglingsen-afk"
+  },
+  "homepage": "https://github.com/liqianglingsen-afk/ppt-style-pilot",
+  "repository": "https://github.com/liqianglingsen-afk/ppt-style-pilot",
+  "license": "MIT",
+  "keywords": [
+    "presentations",
+    "powerpoint",
+    "google-slides",
+    "design-system",
+    "style-matching"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "PPT Style Pilot",
+    "shortDescription": "Automatically match content to a polished presentation style.",
+    "longDescription": "Analyzes the audience, purpose, content density, brand character, and delivery context; ranks 14 presentation aesthetics; creates an executable style specification; and orchestrates the official Presentations workflow with sourcing and visual QA.",
+    "developerName": "Leo",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "为这份内容自动匹配最佳 PPT 风格并制作演示文稿。",
+      "比较三个适合这份路演的视觉方向，再生成最佳方案。",
+      "按照品牌资料规划并制作一份审美高级的 PPT。"
+    ],
+    "brandColor": "#3157D5",
+    "websiteURL": "https://github.com/liqianglingsen-afk/ppt-style-pilot",
+    "privacyPolicyURL": "https://github.com/liqianglingsen-afk/ppt-style-pilot/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/liqianglingsen-afk/ppt-style-pilot/blob/main/TERMS.md"
+  }
+}

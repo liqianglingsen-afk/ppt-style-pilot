@@ -1,0 +1,7 @@
+interface:
+  display_name: "PPT Style Pilot"
+  short_description: "自动匹配14种PPT风格并编排研究、制作与视觉质量验收"
+  default_prompt: "Use $ppt-style-pilot to match the best visual style and create a polished presentation from my content."
+
+policy:
+  allow_implicit_invocation: true

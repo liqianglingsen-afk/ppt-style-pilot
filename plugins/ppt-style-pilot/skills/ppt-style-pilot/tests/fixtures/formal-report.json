@@ -1,0 +1,37 @@
+{
+  "expectedPrimary": "data-storytelling",
+  "brief": {
+    "title": "年度经营与战略汇报",
+    "objective": "向管理层说明经营结果并请求资源决策",
+    "audience": ["董事会", "高级管理层"],
+    "industry": "regulated-enterprise",
+    "delivery": "read-and-present",
+    "targets": {
+      "clarity": 10,
+      "trust": 10,
+      "emotion": 3,
+      "premium": 7,
+      "innovation": 5,
+      "warmth": 3,
+      "density": 10,
+      "data": 10,
+      "photography": 2,
+      "stage": 6,
+      "reading": 10,
+      "experimentation": 2
+    },
+    "weights": {
+      "clarity": 1.5,
+      "trust": 1.5,
+      "density": 1.4,
+      "data": 1.5,
+      "reading": 1.4
+    },
+    "constraints": {
+      "regulated": true,
+      "requiresData": true,
+      "minTrust": 8,
+      "maxExperimentation": 4
+    }
+  }
+}

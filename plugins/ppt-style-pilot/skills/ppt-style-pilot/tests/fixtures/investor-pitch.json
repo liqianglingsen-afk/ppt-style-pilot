@@ -1,0 +1,35 @@
+{
+  "expectedPrimary": "swiss-style",
+  "brief": {
+    "title": "AI 软件种子轮融资路演",
+    "objective": "建立信任并推动投资人进入下一轮沟通",
+    "audience": ["风险投资人"],
+    "industry": "software",
+    "delivery": "live",
+    "targets": {
+      "clarity": 9,
+      "trust": 9,
+      "emotion": 5,
+      "premium": 8,
+      "innovation": 7,
+      "warmth": 3,
+      "density": 8,
+      "data": 8,
+      "photography": 5,
+      "stage": 7,
+      "reading": 8,
+      "experimentation": 4
+    },
+    "weights": {
+      "clarity": 1.5,
+      "trust": 1.5,
+      "premium": 1.2,
+      "data": 1.2
+    },
+    "constraints": {
+      "requiresData": true,
+      "minTrust": 7,
+      "maxExperimentation": 6
+    }
+  }
+}

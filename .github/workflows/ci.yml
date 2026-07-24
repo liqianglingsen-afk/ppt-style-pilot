@@ -1,0 +1,23 @@
+name: Validate plugin
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    tags: ['v*']
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check plugin manifest
+        run: >-
+          node -e 'const fs=require("fs"); const m=JSON.parse(fs.readFileSync("plugins/ppt-style-pilot/.codex-plugin/plugin.json","utf8")); const required=["name","version","description","skills","author","interface"]; const missing=required.filter((k)=>!m[k]); if(missing.length) throw new Error(`Missing manifest fields: ${missing.join(", ")}`); if(!/^\d+\.\d+\.\d+([+-].+)?$/.test(m.version)) throw new Error("Plugin version must be semver"); console.log(`${m.name}@${m.version} manifest OK`);'
+      - name: Validate style library
+        run: node plugins/ppt-style-pilot/skills/ppt-style-pilot/scripts/validate-library.mjs
+      - name: Test matcher
+        run: node plugins/ppt-style-pilot/skills/ppt-style-pilot/scripts/test-matcher.mjs
